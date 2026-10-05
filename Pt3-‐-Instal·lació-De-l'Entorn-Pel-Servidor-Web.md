@@ -17,6 +17,7 @@
 ```bash
 sudo apt update
 sudo apt upgrade -y
+```
 
 <p>Després de l’actualització, he reiniciat la màquina virtual perquè s’apliquessin correctament els canvis.</p>
 
