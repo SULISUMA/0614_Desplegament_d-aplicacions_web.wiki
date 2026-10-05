@@ -1,4 +1,3 @@
-Pt3 – Instal·lació de l’entorn per al servidor Web
 Introducció
 En aquesta pràctica he preparat l’entorn necessari per poder treballar amb un servidor web. Per fer-ho, he utilitzat una màquina virtual amb Ubuntu Server 24.04.4 LTS i posteriorment hi he instal·lat Docker, que serà l’eina que utilitzaré per executar el servidor web Nginx.
 
