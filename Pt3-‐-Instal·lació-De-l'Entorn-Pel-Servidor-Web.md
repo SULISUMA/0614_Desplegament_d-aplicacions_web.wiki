@@ -1,18 +1,14 @@
-<h2>Introducció</h2>
+<h2>Introducció i Màquina virtual</h2>
 
-<p>En aquesta pràctica he preparat l’entorn necessari per poder treballar amb un servidor web. Per fer-ho, he utilitzat una màquina virtual amb Ubuntu Server 24.04.4 LTS i posteriorment hi he instal·lat Docker, que serà l’eina que utilitzaré per executar el servidor web Nginx.</p>
+<p>En aquesta pràctica he preparat un entorn per poder treballar amb un servidor web. Per fer-ho, he utilitzat una màquina virtual en VMware amb Ubuntu Server 24.04.4 LTS on l'hi he instal·lat Docker, que es l'eina que he utilitzat per executar el servidor web Nginx.</p>
 
-<h2>Màquina virtual i instal·lació d’Ubuntu Server</h2>
-
-<p>Primer he creat una màquina virtual amb VMware Workstation i hi he instal·lat Ubuntu Server 24.04.4 LTS. Durant la instal·lació he configurat l’usuari didac i el nom de la màquina ubuntuserver.</p>
-
-<p>Un cop instal·lat el sistema, he comprovat que la màquina virtual disposava de connexió a Internet i que funcionava correctament.</p>
+<p>Durant la instal·lació he configurat la màquina amb l’usuari "didac" i el nom de la màquina "ubuntuserver". Un cop instal·lat el sistema, he comprovat que la màquina virtual disposava de connexió a Internet i que funcionava correctament.</p>
 
 <h2>Configuració de xarxa</h2>
 
-<p>La màquina virtual ha obtingut la IP 192.168.229.131 a través de la interfície de xarxa ens33. Aquesta IP m’ha permès accedir posteriorment al servidor des de l’ordinador principal.</p>
+<p>L'hi he posat a la màquina la IP "192.168.229.131" a través de la interfície de xarxa ens33. Aquesta IP es la que he utilitzat al servidor des de l’ordinador principal.</p>
 
-<p>També he comprovat la connexió a Internet mitjançant un ping a Google, obtenint resposta correctament.</p>
+<p>A mes, tambe he comprovat que la connexió a Internet sigui estable i activa mitjançant un ping a Google.</p>
 
 <h2>Actualització del sistema</h2>
 
