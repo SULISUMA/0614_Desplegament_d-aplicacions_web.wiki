@@ -40,21 +40,25 @@ sudo docker --version
 
 <p>També he executat el contenidor de prova hello-world com a meme inicial :</p>
 
+```bash
 sudo docker run hello-world
+```
 
-<p>El resultat ha confirmat que Docker estava instal·lat i funcionava correctament.</p>
+<p>El resultat m'ha confirmat que Docker estava ben instal·lat i que funcionava correctament.</p>
 
 <h2>Connexió mitjançant SSH</h2>
 
 <p>Per facilitar el treball amb la màquina virtual, he utilitzat SSH des del meu ordinador principal. D’aquesta manera he pogut connectar-me al servidor Ubuntu mitjançant:</p>
 
+```bash
 ssh [didac@192.168.229.131](mailto:didac@192.168.229.131)
+```
 
-<p>Això m’ha permès administrar la màquina virtual directament des de PowerShell.</p>
+<p>Això m’ha permès administrar la màquina virtual directament des de PowerShell, ja que desde aqui estic més a gust i m'agrada més.</p>
 
 <h2>Conclusió</h2>
 
-<p>Amb aquesta pràctica he preparat l’entorn necessari per al desplegament del servidor web. He instal·lat i configurat Ubuntu Server en una màquina virtual i he instal·lat Docker i Docker Compose, comprovant que funcionaven correctament. Aquest entorn és el que he utilitzat posteriorment per instal·lar i executar el servidor web Nginx.</p>
+<p>Amb aquesta pràctica he creat un entorn per l'assignatura de desplegament d'aplicacions webs. He instal·lat i configurat Ubuntu Server en una màquina virtual i he instal·lat Docker i Docker Compose, comprovant que funcionaven correctament. Aquest entorn és el que he utilitzat posteriorment per instal·lar i executar el servidor web Nginx.</p>
 
 
 
