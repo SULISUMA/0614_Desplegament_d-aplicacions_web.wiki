@@ -12,7 +12,8 @@
 
 <h2>Actualització del sistema</h2>
 
-<p>Abans d’instal·lar Docker, he actualitzat els paquets del sistema per assegurar-me que Ubuntu estava al dia. He utilitzat les següents ordres:</p>
+<p>Abans d’instal·lar Docker, he actualitzat els paquets del sistema per assegurar-me que Ubuntu estava al dia.</p>
+<p>He utilitzat les següents ordres:</p>
 
 ```bash
 sudo apt update
