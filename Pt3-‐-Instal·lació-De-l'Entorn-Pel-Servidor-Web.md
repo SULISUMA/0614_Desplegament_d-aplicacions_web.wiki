@@ -20,21 +20,25 @@ sudo apt update
 sudo apt upgrade -y
 ```
 
-<p>Després de l’actualització, he reiniciat la màquina virtual perquè s’apliquessin correctament els canvis.</p>
+<p>Després de l’actualització, he reiniciat la màquina perquè s’apliquessin els canvis.</p>
 
 <h2>Instal·lació de Docker</h2>
 
-<p>A continuació he instal·lat Docker utilitzant el repositori oficial de Docker. Primer he instal·lat les eines necessàries i he configurat la clau i el repositori oficial. Finalment, he instal·lat Docker Engine i els complements necessaris, inclòs Docker Compose, amb:</p>
+<p>Després he instal·lat Docker utilitzant el repositori oficial de Docker, on he instal·lat les eines necessàries i he configurat la clau i el repositori oficial. Finalment, he instal·lat Docker Engine i els complements necessaris, inclòs Docker Compose, amb:</p>
 
+```bash
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
+```
 
 <h2>Comprovació de Docker</h2>
 
 <p>Per comprovar que la instal·lació s’havia realitzat correctament, he consultat la versió de Docker:</p>
 
+```bash
 sudo docker --version
+```
 
-<p>També he executat el contenidor de prova hello-world:</p>
+<p>També he executat el contenidor de prova hello-world com a meme inicial :</p>
 
 sudo docker run hello-world
 
