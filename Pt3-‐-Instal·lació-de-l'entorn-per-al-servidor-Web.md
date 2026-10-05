@@ -2,7 +2,7 @@ Pt3 – Instal·lació de l’entorn per al servidor Web
 Introducció
 En aquesta pràctica he preparat l’entorn necessari per poder treballar amb un servidor web. Per fer-ho, he utilitzat una màquina virtual amb Ubuntu Server 24.04.4 LTS i posteriorment hi he instal·lat Docker, que serà l’eina que utilitzaré per executar el servidor web Nginx.
 
-<h1>Màquina virtual i instal·lació d’Ubuntu Server</h1>
+<h2>Màquina virtual i instal·lació d’Ubuntu Server</h2>
 Primer he creat una màquina virtual amb VMware Workstation i hi he instal·lat Ubuntu Server 24.04.4 LTS. Durant la instal·lació he configurat l’usuari didac i el nom de la màquina ubuntuserver.
 Un cop instal·lat el sistema, he comprovat que la màquina virtual disposava de connexió a Internet i que funcionava correctament.
 Configuració de xarxa
