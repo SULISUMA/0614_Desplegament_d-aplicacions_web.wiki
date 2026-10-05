@@ -1,5 +1,3 @@
-# Pt3 - Instal·lació de l'entorn per al servidor Web
-
 ## 1. Introducció
 
 En aquesta pràctica he preparat l'entorn necessari per poder treballar amb un servidor web.
