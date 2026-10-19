@@ -17,7 +17,7 @@ Aquí documento les pràctiques, configuracions i projectes realitzats durant el
 
 ## 📌 Pràctiques destacades
 
-- 🌐 **Pt3 — Entorn servidor web**
+- 🌐 **Pt3 — Entorn web**
 - 🐳 **Pt4 — Nginx**
 - 🛠️ **Pt5 — Portainer**
 
