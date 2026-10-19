@@ -5,7 +5,7 @@
 
 ## 🖥️ RA1
 
-  - [🌐 Pt3 — Instal·lació de l'entorn per al servidor web](Pt3---Instal·lació-De-l'Entorn-Pel-Servidor-Web)
+  - [🌐 Pt3 — Entorn del servidor web](Pt3---Entorn del servidor web)
   - [🐳 Pt4 — Nginx](NOM_REAL_PAGINA_PT4)
   - [⚙️ Pt5 — Portainer](NOM_REAL_PAGINA_PT5)
 
