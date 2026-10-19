@@ -46,19 +46,7 @@ services:
       - ./html:/usr/share/nginx/html
 ```
 
-### 🔍 Explicació de la configuració
-
-- **`services:`** defineix els serveis que s'executaran amb Docker Compose.
-- **`web:`** és el nom assignat al servei Nginx.
-- **`image: nginx:latest`** indica que s'utilitzarà la imatge de Nginx disponible a Docker Hub amb l'etiqueta `latest`.
-- **`container_name: nginx-web`** assigna un nom fix al contenidor.
-- **`ports:`** publica els ports del contenidor a la màquina host:
-  - `80:80`: permet accedir al servidor mitjançant HTTP.
-  - `443:443`: publica el port destinat a HTTPS.
-- **`restart: always`** configura el reinici automàtic del contenidor quan Docker l'hagi d'iniciar de nou.
-- **`volumes:`** connecta la carpeta local `html` amb la carpeta `/usr/share/nginx/html` del contenidor, on Nginx serveix els fitxers web.
-
-D'aquesta manera, els fitxers de la pàgina web es conserven a la màquina host i no depenen del cicle de vida del contenidor.
+D'aquesta manera, els fitxers de la pàgina web es conserven a la màquina host i no depenen del contenidor.
 
 ## 🔐 4. Configuració dels permisos
 
