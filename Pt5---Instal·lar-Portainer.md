@@ -83,4 +83,4 @@ He comprovat que es podien visualitzar els contenidors existents, inclosos el se
 
 La instal·lació s'ha completat correctament. Portainer permet gestionar visualment els recursos de Docker des del navegador, facilitant l'administració dels contenidors sense haver d'utilitzar exclusivament el terminal.
 
-<img width="1000" height="600" alt="Captura de pantalla 2026-10-19 160623" src="https://github.com/user-attachments/assets/2b152b11-92df-4af8-a9c0-f9fac931c35e" />
+<img width="850" height="400" alt="Captura de pantalla 2026-10-19 160623" src="https://github.com/user-attachments/assets/2b152b11-92df-4af8-a9c0-f9fac931c35e" />
