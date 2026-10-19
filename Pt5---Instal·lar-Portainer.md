@@ -1,4 +1,4 @@
-# ⚙️ Pt5 — Instal·lació de Portainer
+# 🛠️ Pt5 — Instal·lació de Portainer
 
 ## 📖 1. Introducció
 
