@@ -1,5 +1,5 @@
 
-# 🖥️ Pt3 — Instal·lació de l'entorn per al servidor web
+# 🖥️ Pt3 — Entorn del servidor web
 
 ## 📖 1. Introducció i màquina virtual
 
