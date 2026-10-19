@@ -22,5 +22,3 @@ Aquí documento les pràctiques, configuracions i projectes realitzats durant el
 - ⚙️ **Pt5 — Instal·lació del gestor de contenidors Portainer**
 
 Consulta els apartats corresponents per veure els procediments i les captures de pantalla de cada pràctica.
-
-<sub>📖 DAW2 · Curs 2026–2027</sub>
