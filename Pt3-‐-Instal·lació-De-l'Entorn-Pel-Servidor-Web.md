@@ -1,61 +1,71 @@
-<h2>Introducció i Màquina virtual</h2>
 
-<p>En aquesta pràctica he preparat un entorn per poder treballar amb un servidor web. Per fer-ho, he utilitzat una màquina virtual en VMware amb Ubuntu Server 24.04.4 LTS on l'hi he instal·lat Docker, que es l'eina que he utilitzat per executar el servidor web Nginx.</p>
+# 🖥️ Pt3 — Instal·lació de l'entorn per al servidor web
 
-<p>Durant la instal·lació he configurat la màquina amb l’usuari "didac" i el nom de la màquina "ubuntuserver". Un cop instal·lat el sistema, he comprovat que la màquina virtual disposava de connexió a Internet i que funcionava correctament.</p>
+## 📖 1. Introducció i màquina virtual
 
-<h2>Configuració de xarxa</h2>
+En aquesta pràctica he preparat un entorn per treballar amb un servidor web. Per fer-ho, he utilitzat una màquina virtual a VMware amb **Ubuntu Server 24.04.4 LTS**, on he instal·lat Docker per executar contenidors, com el servidor web Nginx.
 
-<p>L'hi he posat a la màquina la IP "192.168.229.131" a través de la interfície de xarxa ens33. Aquesta IP es la que he utilitzat al servidor des de l’ordinador principal.</p>
+Durant la instal·lació he configurat l'usuari `didac` i el nom de la màquina `ubuntuserver`. Un cop instal·lat el sistema, he comprovat que la màquina virtual disposava de connexió a Internet.
 
-<p>A mes, tambe he comprovat que la connexió a Internet sigui estable i activa mitjançant un ping a Google.</p>
+## 🌐 2. Configuració de xarxa
 
-<h2>Actualització del sistema</h2>
+He configurat la màquina virtual amb l'adreça IP `192.168.229.131` a través de la interfície de xarxa `ens33`. Aquesta adreça m'ha permès accedir al servidor des de l'ordinador principal.
 
-<p>Abans d’instal·lar Docker, he actualitzat els paquets del sistema per assegurar-me que Ubuntu estava al dia.</p>
-<p>He utilitzat les següents ordres:</p>
+També he comprovat que la connexió a Internet funcionés correctament mitjançant una prova de connectivitat amb `ping`.
+
+## 🔄 3. Actualització del sistema
+
+Abans d'instal·lar Docker, he actualitzat els paquets del sistema per assegurar-me que Ubuntu estigués al dia.
+
+He executat les ordres següents:
 
 ```bash
 sudo apt update
 sudo apt upgrade -y
 ```
 
-<p>Després de l’actualització, he reiniciat la màquina perquè s’apliquessin els canvis.</p>
+Després de l'actualització, he reiniciat la màquina virtual perquè s'apliquessin els canvis necessaris.
 
-<h2>Instal·lació de Docker</h2>
+## 🐳 4. Instal·lació de Docker
 
-<p>Després he instal·lat Docker utilitzant el repositori oficial de Docker, on he instal·lat les eines necessàries i he configurat la clau i el repositori oficial. Finalment, he instal·lat Docker Engine i els complements necessaris, inclòs Docker Compose, amb:</p>
+He instal·lat Docker Engine mitjançant el repositori oficial de Docker, configurant prèviament la clau i el repositori corresponents.
+
+Finalment, he instal·lat Docker i els complements necessaris, inclòs el connector de Docker Compose:
 
 ```bash
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin -y
 ```
 
-<h2>Comprovació de Docker</h2>
+## ✅ 5. Comprovació de Docker
 
-<p>Per comprovar que la instal·lació s’havia realitzat correctament, he consultat la versió de Docker:</p>
+Per comprovar que la instal·lació s'havia realitzat correctament, he consultat la versió de Docker:
 
 ```bash
 sudo docker --version
 ```
 
-<p>També he executat el contenidor de prova hello-world com a meme:</p>
+També he executat el contenidor de prova `hello-world`:
 
 ```bash
 sudo docker run hello-world
 ```
 
-<p>El resultat m'ha confirmat que Docker estava ben instal·lat i que funcionava correctament.</p>
+El missatge de confirmació que mostra aquest contenidor m'ha permès comprovar que Docker estava instal·lat i funcionava correctament.
 
-<h2>Connexió mitjançant SSH</h2>
+## 🔐 6. Connexió mitjançant SSH
 
-<p>Per facilitar el treball amb la màquina virtual, he utilitzat SSH des del meu ordinador principal. D’aquesta manera he pogut connectar-me al servidor Ubuntu mitjançant:</p>
+Per facilitar l'administració de la màquina virtual, m'he connectat al servidor Ubuntu des del PowerShell de Windows mitjançant SSH.
+
+He utilitzat la comanda següent:
 
 ```bash
-ssh [didac@192.168.229.131](mailto:didac@192.168.229.131)
+ssh didac@192.168.229.131
 ```
 
-<p>Això m’ha permès administrar la màquina virtual directament des de PowerShell, ja que desde aqui estic més a gust i m'agrada més.</p>
+Aquesta connexió m'ha permès executar les comandes directament des de l'ordinador principal, sense haver de treballar contínuament des de la consola de la màquina virtual.
 
-<h2>Conclusió</h2>
+## 🎯 7. Resultat final
 
-<p>Amb aquesta pràctica he creat un entorn per l'assignatura de desplegament d'aplicacions webs. He instal·lat i configurat Ubuntu Server en una màquina virtual i he instal·lat Docker i Docker Compose, comprovant que funcionaven correctament. Aquest entorn és el que he utilitzat posteriorment en la pt4 per instal·lar i executar el servidor web amb Nginx.</p>
+Amb aquesta pràctica he preparat l'entorn necessari per a l'assignatura de desplegament d'aplicacions web. He configurat Ubuntu Server en una màquina virtual, he instal·lat Docker i Docker Compose i n'he comprovat el funcionament.
+
+Aquest entorn m'ha servit posteriorment per instal·lar i executar el servidor web Nginx a la pràctica següent.
