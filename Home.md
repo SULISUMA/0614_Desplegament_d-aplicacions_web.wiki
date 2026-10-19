@@ -17,8 +17,8 @@ Aquí documento les pràctiques, configuracions i projectes realitzats durant el
 
 ## 📌 Pràctiques destacades
 
-- 🌐 **Pt3 — Instal·lació de l'entorn del servidor web**
-- 🐳 **Pt4 — Instal·lació de Nginx**
-- 🛠️ **Pt5 — Instal·lació del gestor de contenidors Portainer**
+- 🌐 **Pt3 — Entorn servidor web**
+- 🐳 **Pt4 — Nginx**
+- 🛠️ **Pt5 — Portainer**
 
 Consulta els apartats corresponents per veure els procediments i les captures de pantalla de cada pràctica.
