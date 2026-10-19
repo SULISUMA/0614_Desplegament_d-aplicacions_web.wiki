@@ -3,7 +3,7 @@
 
 - [🏠 Inici](Home)
 
-## 🖥️ RA1 — Sistemes i desplegament
+## 🖥️ RA1
 
   - [🌐 Pt3 — Entorn del servidor web](Pt3---Instal·lació-De-l'Entorn-Pel-Servidor-Web)
   - [🐳 Pt4 — Nginx](NOM_REAL_PAGINA_PT4)
