@@ -4,9 +4,9 @@
 
 En aquesta pràctica he instal·lat MySQL i phpMyAdmin mitjançant Docker Compose.
 
-L'objectiu és desplegar un servidor de bases de dades MySQL, crear una base de dades i administrar-la mitjançant phpMyAdmin, una eina amb interfície web.
+L'objectiu és fer un servidor de bases de dades MySQL, crear una base de dades i administrar-la amb phpMyAdmin per a la interfície web.
 
-A més, he creat una xarxa Docker personalitzada des de Portainer per connectar els contenidors de NGINX, MySQL i phpMyAdmin i permetre la comunicació entre ells.
+A més, he creat una xarxa Docker des de Portainer per connectar els contenidors de NGINX, MySQL i phpMyAdmin i permetre la comunicació entre ells.
 
 ## 📁 2. Creació del directori de treball
 
@@ -50,7 +50,7 @@ volumes:
   mysql_data:
 ```
 
-En aquesta configuració s'estableix la contrasenya de l'usuari root, es crea automàticament la base de dades `my_database` i es configura un volum persistent per conservar les dades de MySQL.
+Amb aquesta configuració s'estableix la contrasenya de l'usuari root, es crea automàticament la base de dades `my_database` i es configura per conservar les dades de MySQL.
 
 ## 🚀 4. Instal·lació i arrencada de MySQL
 
@@ -76,7 +76,7 @@ Després d'instal·lar MySQL, he accedit a Portainer des del navegador mitjança
 https://192.168.229.131:9443
 ```
 
-Un cop dins de l'entorn local (`local`), he accedit a l'apartat Networks i he seleccionat Add network per crear una xarxa personalitzada.
+Un cop dins de l'entorn local (`local`), he accedit a l'apartat Networks i he afegit un nou network per crear una xarxa personalitzada.
 
 He configurat els paràmetres següents:
 
@@ -127,7 +127,7 @@ services:
       - "8080:80"
 ```
 
-En aquesta configuració, `PMA_HOST` indica el nom del contenidor MySQL al qual s'ha de connectar phpMyAdmin, mentre que `PMA_PORT` especifica el port de connexió.
+Amb aquesta configuració, `PMA_HOST` el que fa es indicar el nom del contenidor MySQL al qual s'ha de connectar phpMyAdmin, mentre que `PMA_PORT` especifica el port de connexió.
 
 Un cop creat el fitxer, he executat la comanda següent per desplegar el contenidor:
 
@@ -202,8 +202,8 @@ Els contenidors connectats a la xarxa tenien les adreces IP següents:
 
 ## 🎯 11. Resultat final
 
-La instal·lació s'ha completat correctament. MySQL i phpMyAdmin funcionen correctament i comparteixen una xarxa Docker personalitzada amb el contenidor NGINX.
+He completat correctament la instal·lació. MySQL i phpMyAdmin funcionen correctament i comparteixen una xarxa Docker personalitzada amb el contenidor NGINX.
 
-A més, s'ha comprovat l'accés a phpMyAdmin des del navegador i la connexió amb el servidor MySQL, permetent visualitzar i administrar la base de dades `my_database`.
+A més, he comprovat l'accés a phpMyAdmin des del navegador i la connexió amb el servidor MySQL, permetent visualitzar i administrar la base de dades `my_database`.
 
 Amb aquesta pràctica he après a desplegar serveis amb Docker Compose, gestionar xarxes Docker des de Portainer i connectar diferents contenidors mitjançant ordres Docker.
