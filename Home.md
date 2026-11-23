@@ -21,5 +21,6 @@ Aquí documento les pràctiques, configuracions i projectes realitzats durant el
   - [🐳 Pt4 — Nginx](Pt4---Instal·lar-servidor-web-Nginx)
   - [🛠️ Pt5 — Portainer](Pt5---Instal·lar-Portainer)
   - [🐬 Pt6 — MySQL + phpMyAdmin](Pt6---Instal·lació-de-MySQL-phpMyAdmin)
+  - [🐘 Pt7 — PHP-FPM](Pt7---PHP-FPM)
 
 Consulta els apartats corresponents per veure els procediments i les captures de pantalla de cada pràctica.
